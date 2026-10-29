@@ -35,6 +35,7 @@ TARGET_BOOTLOADER_BOARD_NAME := veux
 
 # Properties
 DEVICE_PROPERTIES_PATH := $(DEVICE_PATH)/properties
+TARGET_ODM_PROP += $(DEVICE_PROPERTIES_PATH)/odm.prop
 TARGET_VENDOR_PROP += $(DEVICE_PROPERTIES_PATH)/vendor.prop
 
 # Include the proprietary files BoardConfig.

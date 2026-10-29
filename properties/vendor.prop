@@ -1,5 +1,71 @@
+# Audio
+persist.vendor.audio.fluence.voicerec=true
+persist.vendor.audio.voicecall.speaker.stereo=true
+ro.qc.sdk.audio.fluencetype=fluence
+ro.vendor.audio.sdk.fluencetype=fluence
+ro.vendor.audio.spk.stereo=true
+ro.vendor.audio.voice.volume.boost=manual
+ro.vendor.audio.soundtrigger=sva
+ro.vendor.audio.soundtrigger.appdefine.cnn.level=45
+ro.vendor.audio.soundtrigger.appdefine.gmm.level=55
+ro.vendor.audio.soundtrigger.appdefine.gmm.user.level=65
+ro.vendor.audio.soundtrigger.appdefine.vop.level=10
+ro.vendor.audio.soundtrigger.lowpower=true
+ro.vendor.audio.soundtrigger.pangaea=1
+ro.vendor.audio.soundtrigger.snr=16
+ro.vendor.audio.soundtrigger.sva-5.0=1
+ro.vendor.audio.soundtrigger.training.level=50
+ro.vendor.audio.soundtrigger.xanzn.cnn.level=70
+ro.vendor.audio.soundtrigger.xanzn.gmm.level=40
+ro.vendor.audio.soundtrigger.xanzn.gmm.user.level=30
+ro.vendor.audio.soundtrigger.xanzn.vop.level=10
+ro.vendor.audio.soundtrigger.xatx.cnn.level=45
+ro.vendor.audio.soundtrigger.xatx.gmm.level=30
+ro.vendor.audio.soundtrigger.xatx.gmm.user.level=40
+ro.vendor.audio.soundtrigger.xatx.vop.level=0
+ro.vendor.audio.soundtrigger.xiaomievent=1
+
 # Bluetooth
 bluetooth.device.default_name=Redmi Note 11 Pro 5G
+bluetooth.profile.asha.central.enabled=false
+
+# DPM
+persist.vendor.dpm.feature=1
+
+# Display
+ro.surface_flinger.use_content_detection_for_refresh_rate=true
+vendor.display.comp_mask=4
+vendor.display.use_smooth_motion=1
 
 # Fingerprint
 ro.hardware.fp.sideCap=true
+
+# Haptics
+sys.haptic.down.normal=2
+sys.haptic.down.strong=5
+sys.haptic.down.weak=0
+sys.haptic.down=5,2
+sys.haptic.dynamiceffect=true
+sys.haptic.flick.light=7,2
+sys.haptic.flick=5,2
+sys.haptic.hold=4,0
+sys.haptic.ignoreWhenCamera=true
+sys.haptic.infinitelevel=true
+sys.haptic.intensityforkeyboard=true
+sys.haptic.long.press=0,1
+sys.haptic.mesh.heavy=8,2
+sys.haptic.mesh.light=5,1
+sys.haptic.mesh.normal=5,2
+sys.haptic.motor=linear
+sys.haptic.pickup=2,2
+sys.haptic.popup.light=6,1
+sys.haptic.popup.normal=6,2
+sys.haptic.runin=13
+sys.haptic.scroll.edge=7,0
+sys.haptic.switch=9,2
+sys.haptic.tap.light=5,2
+sys.haptic.tap.normal=3,2
+sys.haptic.trigger.drawer=2,0
+
+# Media
+vendor.mm.enable.qcom_parser=16777215

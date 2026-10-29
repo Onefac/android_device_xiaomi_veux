@@ -1,0 +1,12 @@
+# Displayfeature
+ro.vendor.mi_sf.aosp_vrr_support=false
+ro.vendor.histogram.enable=true
+ro.vendor.gcp.enable=0
+ro.vendor.fps.switch.default=true
+ro.vendor.display.type=oled
+ro.vendor.display.svi=1
+ro.vendor.display.sensortype=2
+ro.vendor.display.default_fps=60
+ro.vendor.colorpick_adjust=true
+ro.vendor.cabc.enable=false
+ro.vendor.bcbc.enable=true
