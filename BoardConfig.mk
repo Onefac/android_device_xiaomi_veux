@@ -43,5 +43,8 @@ TARGET_VENDOR_PROP += $(DEVICE_PROPERTIES_PATH)/vendor.prop
 # SEPolicy
 BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor
 
+# VINTF
+DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/manifest.xml
+
 # Include the proprietary files BoardConfig.
 include vendor/xiaomi/veux/BoardConfigVendor.mk
