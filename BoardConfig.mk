@@ -30,5 +30,8 @@ TARGET_KERNEL_EXT_MODULES := \
     qcom/opensource/securemsm-kernel \
     qcom/opensource/display-drivers/msm
 
+# Board
+TARGET_BOOTLOADER_BOARD_NAME := veux
+
 # Include the proprietary files BoardConfig.
 include vendor/xiaomi/veux/BoardConfigVendor.mk
