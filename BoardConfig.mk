@@ -32,6 +32,9 @@ TARGET_KERNEL_EXT_MODULES := \
     qcom/opensource/securemsm-kernel \
     qcom/opensource/display-drivers/msm
 
+# Board
+TARGET_BOOTLOADER_BOARD_NAME := veux
+
 # SEPolicy
 BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor
 
