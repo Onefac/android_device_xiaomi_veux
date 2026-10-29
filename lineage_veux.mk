@@ -20,4 +20,9 @@ PRODUCT_BRAND := Redmi
 PRODUCT_MODEL := Redmi Note 11 Pro 5G
 
 PRODUCT_BUILD_PROP_OVERRIDES += \
-    DeviceProduct=veux_global
+    BuildDesc="veux_global-user 13 TKQ1.221114.001 V816.0.12.0.TKCMIXM release-keys" \
+    BuildFingerprint=Redmi/veux_global/veux:13/TKQ1.221114.001/V816.0.12.0.TKCMIXM:user/release-keys \
+    DeviceName=veux \
+    DeviceProduct=veux_global \
+    SystemDevice=veux \
+    SystemName=veux_global
