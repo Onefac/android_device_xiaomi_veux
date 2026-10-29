@@ -10,3 +10,6 @@ ro.vendor.display.default_fps=60
 ro.vendor.colorpick_adjust=true
 ro.vendor.cabc.enable=false
 ro.vendor.bcbc.enable=true
+
+# Marketname
+ro.product.odm.marketname=Redmi Note 11 Pro 5G
