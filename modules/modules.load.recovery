@@ -123,3 +123,4 @@ smcinvoke_dlkm.ko
 msm_drm.ko
 msm-mmrm.ko
 qseecom_dlkm.ko
+goodix_core.ko

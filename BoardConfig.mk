@@ -30,7 +30,8 @@ TARGET_KERNEL_EXT_MODULES := \
     qcom/opensource/mm-drivers/sync_fence \
     qcom/opensource/mm-drivers/msm_ext_display \
     qcom/opensource/securemsm-kernel \
-    qcom/opensource/display-drivers/msm
+    qcom/opensource/display-drivers/msm \
+    qcom/opensource/touch-drivers
 
 # Board
 TARGET_BOOTLOADER_BOARD_NAME := veux
