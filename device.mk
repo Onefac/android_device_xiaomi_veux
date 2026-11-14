@@ -27,6 +27,11 @@ PRODUCT_SHIPPING_API_LEVEL := 30
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)
 
+# Touchscreen
+PRODUCT_COPY_FILES += \
+    vendor/xiaomi/veux/proprietary/vendor/firmware/goodix_cfg_group.bin:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/lib/firmware/goodix_cfg_group.bin \
+    vendor/xiaomi/veux/proprietary/vendor/firmware/goodix_firmware.bin:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/lib/firmware/goodix_firmware.bin
+
 # Inherit from the common OEM chipset makefile.
 $(call inherit-product, device/xiaomi/sm6375-common/common.mk)
 
