@@ -3,6 +3,10 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+# NFC
+PRODUCT_PACKAGES += \
+    android.hardware.nfc-service.nxp
+
 # Overlay
 PRODUCT_PACKAGES += \
     FrameworkOverlayVeux \
