@@ -138,3 +138,4 @@ qcom-qpnp-qg.ko
 qcom-smb1355-charger.ko
 qcom-smb1398-charger.ko
 goodix_core.ko
+msm_kgsl
