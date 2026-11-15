@@ -141,3 +141,7 @@ goodix_core.ko
 msm_kgsl
 frpc-adsprpc
 cdsp-loader
+bq25890_charger.ko
+bq27xxx_battery.ko
+bq27xxx_battery_i2c.ko
+tcpci_rt1711h.ko
