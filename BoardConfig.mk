@@ -34,7 +34,8 @@ TARGET_KERNEL_EXT_MODULES := \
     qcom/opensource/touch-drivers \
     qcom/opensource/wlan/platform \
     qcom/opensource/wlan/qcacld-3.0/.wlan \
-    qcom/opensource/bt-kernel
+    qcom/opensource/bt-kernel \
+    nxp/opensource/driver
 
 # Board
 TARGET_BOOTLOADER_BOARD_NAME := veux
