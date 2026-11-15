@@ -31,7 +31,10 @@ TARGET_KERNEL_EXT_MODULES := \
     qcom/opensource/display-drivers/msm \
     qcom/opensource/dsp-kernel \
     qcom/opensource/graphics-kernel \
-    qcom/opensource/touch-drivers
+    qcom/opensource/touch-drivers \
+    qcom/opensource/wlan/platform \
+    qcom/opensource/wlan/qcacld-3.0/.wlan \
+    qcom/opensource/bt-kernel
 
 # Board
 TARGET_BOOTLOADER_BOARD_NAME := veux
