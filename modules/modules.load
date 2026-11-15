@@ -121,6 +121,12 @@ stm_ftrace.ko
 snd-usb-audio-qmi.ko
 cfg80211.ko
 mac80211.ko
+wlan_firmware_service.ko
+cnss_utils.ko
+cnss_prealloc.ko
+cnss_nl.ko
+icnss2.ko
+wlan.ko
 qcedev-mod_dlkm.ko
 qcrypto-msm_dlkm.ko
 qce50_dlkm.ko
@@ -148,3 +154,5 @@ sc8551_charger.ko
 ln8000_charger.ko
 ln8000_charger_2.ko
 pd_policy_manager.ko
+btpower.ko
+bt_fm_slim.ko
