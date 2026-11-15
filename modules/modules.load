@@ -156,3 +156,4 @@ ln8000_charger_2.ko
 pd_policy_manager.ko
 btpower.ko
 bt_fm_slim.ko
+nxp-nci.ko
