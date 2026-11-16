@@ -1,0 +1,44 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+cc_binary {
+    name: "vendor.qti.hardware.display.allocator@4.0-service.veux",
+    vendor: true,
+    relative_install_path: "hw",
+    srcs: [
+        "QtiAllocator.cpp",
+        "service.cpp",
+    ],
+    // Private gralloc headers of the blair display HAL
+    include_dirs: ["hardware/qcom-caf/blair/display/gralloc"],
+    header_libs: [
+        "display_headers",
+        "qti_kernel_headers",
+        "qti_display_kernel_headers",
+    ],
+    shared_libs: [
+        "libcutils",
+        "libhidlbase",
+        "liblog",
+        "libutils",
+        "libgralloccore",
+        "libgrallocutils",
+        "libgralloctypes",
+        "android.hardware.graphics.allocator@4.0",
+        "android.hardware.graphics.mapper@4.0",
+        "vendor.qti.hardware.display.allocator@4.0",
+        "vendor.qti.hardware.display.mapper@4.0",
+        "vendor.qti.hardware.display.mapperextensions@1.0",
+        "vendor.qti.hardware.display.mapperextensions@1.1",
+        "vendor.qti.hardware.display.mapperextensions@1.2",
+        "vendor.qti.hardware.display.mapperextensions@1.3",
+    ],
+    cflags: [
+        "-DLOG_TAG=\"qdgralloc\"",
+        "-D__QTI_DISPLAY_GRALLOC__",
+    ],
+    init_rc: ["vendor.qti.hardware.display.allocator@4.0-service.veux.rc"],
+    vintf_fragments: ["vendor.qti.hardware.display.allocator@4.0-service.veux.xml"],
+}

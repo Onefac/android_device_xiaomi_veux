@@ -9,6 +9,10 @@ PRODUCT_PACKAGES += \
     android.hardware.camera.provider@2.4-service_64 \
     vendor.qti.hardware.camera.postproc@1.0.vendor
 
+# Display
+PRODUCT_PACKAGES += \
+    vendor.qti.hardware.display.allocator@4.0-service.veux
+
 # Fingerprint
 PRODUCT_PACKAGES += \
     android.hardware.biometrics.fingerprint-service.xiaomi
