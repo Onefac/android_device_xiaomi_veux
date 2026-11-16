@@ -32,6 +32,7 @@ TARGET_KERNEL_EXT_MODULES := \
     qcom/opensource/securemsm-kernel \
     qcom/opensource/display-drivers/msm \
     qcom/opensource/dsp-kernel \
+    qcom/opensource/audio-kernel-legacy \
     qcom/opensource/graphics-kernel \
     qcom/opensource/touch-drivers \
     qcom/opensource/datarmnet-ext/mem \
