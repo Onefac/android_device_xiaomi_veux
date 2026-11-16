@@ -26,6 +26,7 @@ SYSTEM_KERNEL_MODULES := $(BOARD_SYSTEM_KERNEL_MODULES_LOAD)
 TARGET_KERNEL_EXT_MODULE_ROOT := kernel/xiaomi/sm6375-modules
 TARGET_KERNEL_EXT_MODULES := \
     qcom/opensource/mmrm-driver \
+    qcom/opensource/video-driver \
     qcom/opensource/mm-drivers/hw_fence \
     qcom/opensource/mm-drivers/sync_fence \
     qcom/opensource/mm-drivers/msm_ext_display \
