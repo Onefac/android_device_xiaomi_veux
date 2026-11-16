@@ -3,6 +3,20 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+# Fingerprint
+PRODUCT_PACKAGES += \
+    android.hardware.biometrics.fingerprint-service.xiaomi
+
+PRODUCT_COPY_FILES += \
+    device/xiaomi/veux/configs/idc/uinput-fpc.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/uinput-fpc.idc \
+    device/xiaomi/veux/configs/idc/uinput-goodixfp.idc:$(TARGET_COPY_OUT_VENDOR)/usr/idc/uinput-goodixfp.idc \
+    device/xiaomi/veux/configs/keylayout/uinput-fpc.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/uinput-fpc.kl \
+    device/xiaomi/veux/configs/keylayout/uinput-goodix.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/uinput-goodix.kl
+
+# Init
+PRODUCT_PACKAGES += \
+    init.veux.rc
+
 # NFC
 PRODUCT_PACKAGES += \
     android.hardware.nfc-service.nxp
