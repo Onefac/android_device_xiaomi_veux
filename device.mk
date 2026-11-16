@@ -3,6 +3,14 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
+# Fingerprint
+PRODUCT_PACKAGES += \
+    android.hardware.biometrics.fingerprint-service.xiaomi
+
+# Init
+PRODUCT_PACKAGES += \
+    init.veux.rc
+
 # NFC
 PRODUCT_PACKAGES += \
     android.hardware.nfc-service.nxp

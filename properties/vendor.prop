@@ -39,6 +39,8 @@ vendor.display.comp_mask=4
 vendor.display.use_smooth_motion=1
 
 # Fingerprint
+persist.vendor.fingerprint.type=side
+persist.vendor.fingerprint.sensor_location=1080|922|0|local:4630947081618265473
 ro.hardware.fp.sideCap=true
 
 # Haptics

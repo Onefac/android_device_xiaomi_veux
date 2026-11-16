@@ -1,0 +1,11 @@
+//
+// SPDX-FileCopyrightText: The LineageOS Project
+// SPDX-License-Identifier: Apache-2.0
+//
+
+prebuilt_etc {
+    name: "init.veux.rc",
+    src: "init.veux.rc",
+    sub_dir: "init",
+    soc_specific: true,
+}
