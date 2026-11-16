@@ -137,6 +137,7 @@ tz_log_dlkm.ko
 msm_drm.ko
 msm-mmrm.ko
 msm_video.ko
+camera.ko
 qseecom_dlkm.ko
 leds-aw2016.ko
 msm_ext_display.ko

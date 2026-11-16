@@ -31,6 +31,7 @@ TARGET_KERNEL_EXT_MODULES := \
     qcom/opensource/mm-drivers/sync_fence \
     qcom/opensource/mm-drivers/msm_ext_display \
     qcom/opensource/securemsm-kernel \
+    qcom/opensource/camera-kernel \
     qcom/opensource/display-drivers/msm \
     qcom/opensource/dsp-kernel \
     qcom/opensource/audio-kernel-legacy \
