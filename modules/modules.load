@@ -152,6 +152,9 @@ bq27xxx_battery.ko
 bq27xxx_battery_i2c.ko
 tcpci_rt1711h.ko
 aw8624.ko
+fpc1020_platform_tee.ko
+gf_spi.ko
+silead_fp.ko
 btpower.ko
 bt_fm_slim.ko
 nxp-nci.ko
