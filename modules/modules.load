@@ -155,6 +155,9 @@ ln8000_charger.ko
 ln8000_charger_2.ko
 pd_policy_manager.ko
 aw8624.ko
+fpc1020_platform_tee.ko
+gf_spi.ko
+silead_fp.ko
 btpower.ko
 bt_fm_slim.ko
 nxp-nci.ko
