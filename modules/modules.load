@@ -151,6 +151,7 @@ bq25890_charger.ko
 bq27xxx_battery.ko
 bq27xxx_battery_i2c.ko
 tcpci_rt1711h.ko
+aw8624.ko
 btpower.ko
 bt_fm_slim.ko
 nxp-nci.ko
