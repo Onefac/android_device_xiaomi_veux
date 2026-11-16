@@ -1,0 +1,311 @@
+# All blobs are extracted from veux OS1.0.12.0.TKCMIXM
+# miui_VEUXGlobal_OS1.0.12.0.TKCMIXM_c42114b47d_13.0
+
+# ACDB
+vendor/etc/acdbdata/QRD/global/aw882xx/QRD_global_aw882xx_Bluetooth_cal.acdb
+vendor/etc/acdbdata/QRD/global/aw882xx/QRD_global_aw882xx_General_cal.acdb
+vendor/etc/acdbdata/QRD/global/aw882xx/QRD_global_aw882xx_Global_cal.acdb
+vendor/etc/acdbdata/QRD/global/aw882xx/QRD_global_aw882xx_Handset_cal.acdb
+vendor/etc/acdbdata/QRD/global/aw882xx/QRD_global_aw882xx_Hdmi_cal.acdb
+vendor/etc/acdbdata/QRD/global/aw882xx/QRD_global_aw882xx_Headset_cal.acdb
+vendor/etc/acdbdata/QRD/global/aw882xx/QRD_global_aw882xx_Speaker_cal.acdb
+vendor/etc/acdbdata/QRD/global/aw882xx/QRD_global_aw882xx_workspaceFile.qwsp
+vendor/etc/acdbdata/QRD/global/fs19xx/QRD_global_fs19xx_Bluetooth_cal.acdb
+vendor/etc/acdbdata/QRD/global/fs19xx/QRD_global_fs19xx_General_cal.acdb
+vendor/etc/acdbdata/QRD/global/fs19xx/QRD_global_fs19xx_Global_cal.acdb
+vendor/etc/acdbdata/QRD/global/fs19xx/QRD_global_fs19xx_Handset_cal.acdb
+vendor/etc/acdbdata/QRD/global/fs19xx/QRD_global_fs19xx_Hdmi_cal.acdb
+vendor/etc/acdbdata/QRD/global/fs19xx/QRD_global_fs19xx_Headset_cal.acdb
+vendor/etc/acdbdata/QRD/global/fs19xx/QRD_global_fs19xx_Speaker_cal.acdb
+vendor/etc/acdbdata/QRD/global/fs19xx/QRD_global_fs19xx_workspaceFile.qwsp
+vendor/etc/acdbdata/QRD/holi-qrdsku1-snd-card/QRD_SKU1_Bluetooth_cal.acdb
+vendor/etc/acdbdata/QRD/holi-qrdsku1-snd-card/QRD_SKU1_General_cal.acdb
+vendor/etc/acdbdata/QRD/holi-qrdsku1-snd-card/QRD_SKU1_Global_cal.acdb
+vendor/etc/acdbdata/QRD/holi-qrdsku1-snd-card/QRD_SKU1_Handset_cal.acdb
+vendor/etc/acdbdata/QRD/holi-qrdsku1-snd-card/QRD_SKU1_Hdmi_cal.acdb
+vendor/etc/acdbdata/QRD/holi-qrdsku1-snd-card/QRD_SKU1_Headset_cal.acdb
+vendor/etc/acdbdata/QRD/holi-qrdsku1-snd-card/QRD_SKU1_Speaker_cal.acdb
+vendor/etc/acdbdata/QRD/holi-qrdsku1-snd-card/QRD_SKU1_workspaceFile.qwsp
+vendor/etc/acdbdata/QRD/india/aw882xx/QRD_india_aw882xx_Bluetooth_cal.acdb
+vendor/etc/acdbdata/QRD/india/aw882xx/QRD_india_aw882xx_General_cal.acdb
+vendor/etc/acdbdata/QRD/india/aw882xx/QRD_india_aw882xx_Global_cal.acdb
+vendor/etc/acdbdata/QRD/india/aw882xx/QRD_india_aw882xx_Handset_cal.acdb
+vendor/etc/acdbdata/QRD/india/aw882xx/QRD_india_aw882xx_Hdmi_cal.acdb
+vendor/etc/acdbdata/QRD/india/aw882xx/QRD_india_aw882xx_Headset_cal.acdb
+vendor/etc/acdbdata/QRD/india/aw882xx/QRD_india_aw882xx_Speaker_cal.acdb
+vendor/etc/acdbdata/QRD/india/aw882xx/QRD_india_aw882xx_workspaceFile.qwsp
+vendor/etc/acdbdata/QRD/india/fs19xx/QRD_india_fs19xx_Bluetooth_cal.acdb
+vendor/etc/acdbdata/QRD/india/fs19xx/QRD_india_fs19xx_General_cal.acdb
+vendor/etc/acdbdata/QRD/india/fs19xx/QRD_india_fs19xx_Global_cal.acdb
+vendor/etc/acdbdata/QRD/india/fs19xx/QRD_india_fs19xx_Handset_cal.acdb
+vendor/etc/acdbdata/QRD/india/fs19xx/QRD_india_fs19xx_Hdmi_cal.acdb
+vendor/etc/acdbdata/QRD/india/fs19xx/QRD_india_fs19xx_Headset_cal.acdb
+vendor/etc/acdbdata/QRD/india/fs19xx/QRD_india_fs19xx_Speaker_cal.acdb
+vendor/etc/acdbdata/QRD/india/fs19xx/QRD_india_fs19xx_workspaceFile.qwsp
+vendor/etc/acdbdata/adsp_avs_config.acdb
+vendor/etc/acdbdata/nn_ns_models/fai__2.0.0_0.1__3.0.0_0.0__eai_1.00.pmd
+vendor/etc/acdbdata/nn_ns_models/fai__2.2.0_0.1__3.0.0_0.0__eai_1.00.pmd
+vendor/etc/acdbdata/nn_vad_models/fai_3.0.0_0.0_eai_1.00.pmd
+
+# ADSP (audio PD)
+vendor/bin/audioadsprpcd
+vendor/etc/init/vendor.qti.audio-adsprpc-service.rc
+vendor/lib/rfsa/adsp/capi_v2_aptX_CLHDAD_Speech_Decoder.so
+vendor/lib/rfsa/adsp/capi_v2_aptX_CLHDADV_Encoder.so
+vendor/lib/rfsa/adsp/capi_v2_dap_cpdp.so
+vendor/lib/rfsa/adsp/misound_karaoke_res.bin
+vendor/lib/rfsa/adsp/misound_karaokemix_res.bin
+vendor/lib/rfsa/adsp/misound_res.bin
+vendor/lib/rfsa/adsp/misound_res_headphone.bin
+vendor/lib/rfsa/adsp/misound_res_spk.bin
+
+# Audio
+vendor/lib64/hw/audio.primary.holi.so
+vendor/lib64/liba2dpoffload.so
+vendor/lib64/libacdb-fts.so
+vendor/lib64/libacdbloader.so
+vendor/lib64/libacdbrtac.so
+vendor/lib64/libadiertac.so
+vendor/lib64/libaudcal.so
+vendor/lib64/libbatterylistener.so
+vendor/lib64/libcomprcapture.so
+vendor/lib64/libexthwplugin.so
+vendor/lib64/libhdmiedid.so
+vendor/lib64/libhfp.so
+vendor/lib64/libqtigef.so
+vendor/lib64/libsndmonitor.so
+vendor/lib64/libspkrprot.so
+vendor/lib64/soundfx/libmisoundfx.so
+vendor/lib64/soundfx/libqcompostprocbundle.so
+vendor/lib64/soundfx/libqcomvisualizer.so
+vendor/lib64/soundfx/libqcomvoiceprocessing.so
+vendor/lib64/soundfx/libvolumelistener.so
+
+# Audio configs
+vendor/etc/audio_effects.xml
+vendor/etc/audio_io_policy.conf:vendor/etc/audio/sku_blair/audio_io_policy.conf
+vendor/etc/audio_platform_info.xml:vendor/etc/audio/sku_blair/audio_platform_info.xml
+vendor/etc/audio_platform_info_intcodec.xml:vendor/etc/audio/sku_blair/audio_platform_info_intcodec.xml
+vendor/etc/audio_platform_info_qrd.xml:vendor/etc/audio/sku_blair/audio_platform_info_qrd.xml
+vendor/etc/audio_policy_configuration.xml
+vendor/etc/audio_tuning_mixer.txt:vendor/etc/audio/sku_blair/audio_tuning_mixer.txt
+vendor/etc/mixer_paths.xml:vendor/etc/audio/sku_blair/mixer_paths.xml
+vendor/etc/mixer_paths_qrd.xml:vendor/etc/audio/sku_blair/mixer_paths_qrd.xml
+vendor/etc/mixer_paths_qrdsku1.xml:vendor/etc/audio/sku_blair/mixer_paths_qrdsku1.xml
+vendor/etc/mixer_paths_qrdsku1_AW88261.xml:vendor/etc/audio/sku_blair/mixer_paths_qrdsku1_AW88261.xml
+vendor/etc/mixer_paths_qrdsku1_FS1962.xml:vendor/etc/audio/sku_blair/mixer_paths_qrdsku1_FS1962.xml
+vendor/etc/mixer_paths_usbc.xml:vendor/etc/audio/sku_blair/mixer_paths_usbc.xml
+
+# DRM
+vendor/lib64/hw/vendor.qti.hardware.qseecom@1.0-impl.so
+vendor/lib64/libminksocket.so
+vendor/lib64/libtrustedapploader.so
+
+# DRM (Widevine)
+vendor/bin/hw/android.hardware.drm@1.3-service.widevine
+vendor/etc/init/android.hardware.drm@1.3-service.widevine.rc
+vendor/etc/vintf/manifest/manifest_android.hardware.drm@1.3-service.widevine.xml
+vendor/lib64/libwvhidl.so
+vendor/lib64/mediadrm/libwvdrmengine.so
+
+# Fingerprint (FPC)
+vendor/lib64/hw/fingerprint.fpc.so:vendor/lib64/hw/fingerprint.fpc.default.so
+
+# Fingerprint (Goodix)
+vendor/lib64/hw/fingerprint.goodix.so:vendor/lib64/hw/fingerprint.goodix.default.so
+vendor/lib64/hw/libgf_hal.so
+vendor/lib64/libgf_ca.so
+vendor/lib64/libgoodixhwfingerprint.so
+vendor/lib64/libvendor.goodix.hardware.biometrics.fingerprint@2.1.so
+
+# Fingerprint (Silead)
+vendor/bin/hw/vendor.silead.hardware.fingerprintext@1.0-service
+vendor/etc/init/vendor.silead.hardware.fingerprintext@1.0-service.rc
+vendor/lib64/hw/fingerprint.silead.so:vendor/lib64/hw/fingerprint.silead.default.so
+vendor/lib64/libsl_fp_impl.so
+vendor/lib64/vendor.silead.hardware.fingerprintext@1.0.so
+
+# Firmware (Adreno)
+vendor/firmware/a615_zap.b00:vendor/firmware/gen6_3_25_0_zap.b00
+vendor/firmware/a615_zap.b01:vendor/firmware/gen6_3_25_0_zap.b01
+vendor/firmware/a615_zap.b02:vendor/firmware/gen6_3_25_0_zap.b02
+vendor/firmware/a615_zap.mdt:vendor/firmware/gen6_3_25_0_zap.mdt
+
+# Firmware (audio)
+vendor/firmware/aw882xx_pid_2113_acf.bin
+vendor/firmware/fs1958.fsm
+
+# Firmware (IPA)
+vendor/firmware/ipa_fws.b00
+vendor/firmware/ipa_fws.b01
+vendor/firmware/ipa_fws.b02
+vendor/firmware/ipa_fws.b03
+vendor/firmware/ipa_fws.b04
+vendor/firmware/ipa_fws.elf
+vendor/firmware/ipa_fws.mdt
+
+# Firmware (touchscreen)
+vendor/firmware/goodix_cfg_group.bin
+vendor/firmware/goodix_firmware.bin
+
+# Firmware (vibrator)
+vendor/firmware/aw8624_haptic.bin
+vendor/firmware/aw8624_osc_rtp_24K_5s.bin
+vendor/firmware/aw8624_rtp.bin
+vendor/firmware/aw8624_rtp_lighthouse.bin
+vendor/firmware/aw8624_rtp_silk.bin
+vendor/firmware/osc_rtp_24K_5s.bin
+
+# Gatekeeper
+vendor/bin/hw/android.hardware.gatekeeper@1.0-service-qti
+vendor/etc/init/android.hardware.gatekeeper@1.0-service-qti.rc
+vendor/lib64/hw/android.hardware.gatekeeper@1.0-impl-qti.so
+
+# GNSS
+vendor/etc/gps.conf
+
+# Keymaster
+vendor/bin/hw/android.hardware.keymaster@4.1-service-qti
+vendor/etc/init/android.hardware.keymaster@4.1-service-qti.rc
+vendor/lib64/libkeymasterprovision.so
+vendor/lib64/libqtikeymaster4.so
+
+# NFC
+vendor/etc/init/init.veux.nfc.rc
+vendor/etc/libnfc-mtp-SN100.conf
+vendor/etc/libnfc-mtp-SN100_38_4MHZ.conf
+vendor/etc/libnfc-nci.conf
+vendor/etc/libnfc-nxp.conf
+vendor/etc/libnfc-qrd-SN100_38_4MHZ.conf
+vendor/lib64/libpn557_fw.so
+
+# QSEECOM
+vendor/bin/hw/vendor.qti.hardware.qseecom@1.0-service
+vendor/etc/init/vendor.qti.hardware.qseecom@1.0-service.rc
+vendor/lib64/vendor.qti.hardware.qseecom@1.0.so
+
+# Secure Processor
+vendor/lib64/vendor.qti.hardware.secureprocessor.common@1.0-helper.so
+vendor/lib64/vendor.qti.hardware.secureprocessor.common@1.0.so
+vendor/lib64/vendor.qti.hardware.secureprocessor.config@1.0.so
+vendor/lib64/vendor.qti.hardware.secureprocessor.device@1.0.so
+
+# Sensors
+vendor/etc/sensors/sns_reg_config
+vendor/lib64/sensors.elliptic.so
+vendor/lib64/sensors.touch.detect.so
+vendor/lib64/libnotifyaudiohal.so|fe4ea475de5a45ee1c1ebb0f4c05c2a6827b53f8
+vendor/lib64/libsensorslog.so
+
+# Sensors configs
+vendor/etc/elliptic_sensor.xml
+vendor/etc/sensors/config/holi_default_sensors.json
+vendor/etc/sensors/config/holi_dynamic_sensors.json
+vendor/etc/sensors/config/holi_power_0.json
+vendor/etc/sensors/config/sensor_devinfo.json
+vendor/etc/sensors/config/sns_amd.json
+vendor/etc/sensors/config/sns_amd_sw_disabled.json
+vendor/etc/sensors/config/sns_amd_sw_enabled.json
+vendor/etc/sensors/config/sns_aod.json
+vendor/etc/sensors/config/sns_aont.json
+vendor/etc/sensors/config/sns_basic_gestures.json
+vendor/etc/sensors/config/sns_bring_to_ear.json
+vendor/etc/sensors/config/sns_ccd.json
+vendor/etc/sensors/config/sns_ccd_v2_walk.json
+vendor/etc/sensors/config/sns_ccd_v3_1_walk.json
+vendor/etc/sensors/config/sns_ccd_v3_walk.json
+vendor/etc/sensors/config/sns_cm.json
+vendor/etc/sensors/config/sns_dae.json
+vendor/etc/sensors/config/sns_device_orient.json
+vendor/etc/sensors/config/sns_diag_filter.json
+vendor/etc/sensors/config/sns_direct_channel.json
+vendor/etc/sensors/config/sns_distance_bound.json
+vendor/etc/sensors/config/sns_dpc.json
+vendor/etc/sensors/config/sns_facing.json
+vendor/etc/sensors/config/sns_fmv.json
+vendor/etc/sensors/config/sns_fmv_legacy.json
+vendor/etc/sensors/config/sns_geomag_rv.json
+vendor/etc/sensors/config/sns_gyro_cal.json
+vendor/etc/sensors/config/sns_heart_rate.json
+vendor/etc/sensors/config/sns_mag_cal.json
+vendor/etc/sensors/config/sns_mag_cal_legacy.json
+vendor/etc/sensors/config/sns_multishake.json
+vendor/etc/sensors/config/sns_pedometer.json
+vendor/etc/sensors/config/sns_rmd.json
+vendor/etc/sensors/config/sns_rotv.json
+vendor/etc/sensors/config/sns_smd.json
+vendor/etc/sensors/config/sns_tilt.json
+vendor/etc/sensors/config/sns_tilt_sw_disabled.json
+vendor/etc/sensors/config/sns_tilt_sw_enabled.json
+vendor/etc/sensors/config/sns_tilt_to_wake.json
+vendor/etc/sensors/config/sns_wrist_pedo.json
+vendor/etc/sensors/config/strait_default_sensors.json
+vendor/etc/sensors/config/strait_dynamic_sensors.json
+vendor/etc/sensors/config/strait_power_0.json
+vendor/etc/sensors/config/veux_qrd_ak991x.json
+vendor/etc/sensors/config/veux_qrd_bu27030.json
+vendor/etc/sensors/config/veux_qrd_icm4x6xx.json
+vendor/etc/sensors/config/veux_qrd_lsm6dso_0.json
+vendor/etc/sensors/config/veux_qrd_qmc6308.json
+vendor/etc/sensors/config/veux_qrd_sx933x.json
+
+# SKU properties
+odm/etc/build_S88006AA1.prop
+odm/etc/build_S88007AA1.prop
+odm/etc/build_S88007EA1.prop
+odm/etc/build_S88008BA1.prop
+odm/etc/build_S88106BA1.prop
+odm/etc/build_S88107BA1.prop
+
+# Thermal configs
+vendor/etc/thermal-arvr.conf
+vendor/etc/thermal-camera.conf
+vendor/etc/thermal-class0.conf
+vendor/etc/thermal-engine.conf
+vendor/etc/thermal-extreme.conf
+vendor/etc/thermal-high.conf
+vendor/etc/thermal-map.conf
+vendor/etc/thermal-mgame.conf
+vendor/etc/thermal-nevigation.conf
+vendor/etc/thermal-nolimits.conf
+vendor/etc/thermal-normal.conf
+vendor/etc/thermal-phone.conf
+vendor/etc/thermal-tgame.conf
+vendor/etc/thermal-video.conf
+vendor/etc/thermal-youtube.conf
+
+# WiFi
+vendor/etc/wifi/WCNSS_qcom_cfg.ini
+
+# GPU firmware
+vendor/firmware/a615_zap.b00
+vendor/firmware/a615_zap.b01
+vendor/firmware/a615_zap.b02
+vendor/firmware/a615_zap.elf
+vendor/firmware/a615_zap.mdt
+vendor/firmware/a619_gmu.bin
+
+# Remote storage (Xiaomi single SIM tag extension)
+vendor/bin/rmt_storage
+
+# WLAN
+vendor/bin/cnss-daemon
+
+# Sensors (SSC)
+vendor/bin/sensors.qti
+vendor/bin/sscrpcd
+vendor/etc/init/init.vendor.sensors.rc
+vendor/etc/init/vendor.sensors.qti.rc
+vendor/etc/init/vendor.sensors.sscrpcd.rc
+vendor/lib/rfsa/adsp/libsns_device_mode_skel.so
+vendor/lib/rfsa/adsp/libsns_low_lat_stream_skel.so
+vendor/lib64/libsensorcal.so
+vendor/lib64/libsns_device_mode_stub.so
+vendor/lib64/libsns_fastRPC_util.so
+vendor/lib64/libsns_low_lat_stream_stub.so
+vendor/lib64/libsns_registry_skel.so
+vendor/lib64/libsnsapi.so
+vendor/lib64/libsnsdiaglog.so
+vendor/lib64/libssc.so
+vendor/lib64/libssc_default_listener.so
+vendor/lib64/sensors.ssc.so
