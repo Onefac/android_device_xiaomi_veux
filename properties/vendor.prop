@@ -29,6 +29,9 @@ ro.vendor.audio.soundtrigger.xiaomievent=1
 bluetooth.device.default_name=Redmi Note 11 Pro 5G
 bluetooth.profile.asha.central.enabled=false
 
+# Camera
+camera.disable_zsl_mode=1
+
 # DPM
 persist.vendor.dpm.feature=1
 
@@ -70,4 +73,5 @@ sys.haptic.tap.normal=3,2
 sys.haptic.trigger.drawer=2,0
 
 # Media
+ro.media.xml_variant.profiles=_vendor
 vendor.mm.enable.qcom_parser=16777215
