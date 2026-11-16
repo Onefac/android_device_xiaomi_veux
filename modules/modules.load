@@ -136,6 +136,7 @@ smcinvoke_dlkm.ko
 tz_log_dlkm.ko
 msm_drm.ko
 msm-mmrm.ko
+msm_video.ko
 qseecom_dlkm.ko
 hwid.ko
 leds-aw2016.ko
