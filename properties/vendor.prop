@@ -1,6 +1,7 @@
 # Audio
 persist.vendor.audio.fluence.voicerec=true
 persist.vendor.audio.voicecall.speaker.stereo=true
+ro.hardware.audio.primary=holi
 ro.qc.sdk.audio.fluencetype=fluence
 ro.vendor.audio.sdk.fluencetype=fluence
 ro.vendor.audio.spk.stereo=true
