@@ -1,4 +1,7 @@
 on boot
+    # Charging control
+    chown system system /sys/class/power_supply/battery/constant_charge_current
+
     # Fingerprint
     mkdir /data/vendor_de/0/goodix 0770 system system
     mkdir /data/vendor/goodix 0777 system system

@@ -23,6 +23,15 @@ PRODUCT_COPY_FILES += \
     device/xiaomi/veux/configs/keylayout/uinput-fpc.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/uinput-fpc.kl \
     device/xiaomi/veux/configs/keylayout/uinput-goodix.kl:$(TARGET_COPY_OUT_VENDOR)/usr/keylayout/uinput-goodix.kl
 
+# Health
+PRODUCT_PACKAGES += \
+    vendor.lineage.health-service.default
+
+# ICHG 0 stops charging while the input keeps powering the system.
+$(call soong_config_set,lineage_health,charging_control_charging_path,/sys/class/power_supply/battery/constant_charge_current)
+$(call soong_config_set,lineage_health,charging_control_charging_enabled,12400000)
+$(call soong_config_set,lineage_health,charging_control_charging_disabled,0)
+
 # Init
 PRODUCT_PACKAGES += \
     init.veux.rc
