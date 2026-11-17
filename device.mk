@@ -35,6 +35,7 @@ PRODUCT_PACKAGES += \
 PRODUCT_PACKAGES += \
     ApertureOverlayVeux \
     FrameworkOverlayVeux \
+    SettingsOverlayVeux \
     SettingsProviderOverlayVeux \
     SystemUIOverlayVeux \
     WifiOverlayVeux

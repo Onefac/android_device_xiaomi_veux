@@ -91,6 +91,14 @@
         <item>20000</item>
     </integer-array>
 
+    <!-- Indicate available ColorDisplayManager.COLOR_MODE_xxx. -->
+    <integer-array name="config_availableColorModes">
+        <item>0</item>   <!-- COLOR_MODE_NATURAL -->
+        <item>256</item> <!-- hal_native -->
+        <item>257</item> <!-- hal_srgb -->
+        <item>258</item> <!-- smart_MC -->
+    </integer-array>
+
     <!-- Default files to pin via Pinner Service -->
     <string-array name="config_defaultPinnerServiceFiles" translatable="false">
         <item>"/apex/com.android.art/javalib/core-oj.jar"</item>
