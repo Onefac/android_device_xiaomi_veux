@@ -6,6 +6,9 @@
 
 import re
 
+from os import path
+from runpy import run_path
+
 from extract_utils.main import (
     ExtractUtils,
     ExtractUtilsModule,
@@ -70,6 +73,13 @@ def blob_fixup_cap_camcorder_profiles(
         f.write(data)
 
 
+panel_convert = run_path(path.join(path.dirname(path.abspath(__file__)), 'panel-convert.py'))
+
+
+def blob_fixup_qdcm_calib(ctx: BlobFixupCtx, file: File, file_path: str, *args, **kwargs):
+    panel_convert['convert_file'](file_path, file_path)
+
+
 blob_fixups: blob_fixups_user_type = {
     (
         'vendor/lib64/hw/fingerprint.goodix.default.so',
@@ -77,6 +87,9 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/lib64/sensors.elliptic.so',
     ): blob_fixup()
         .fix_soname(),
+    # The Snapdragon color manager only reads JSON V3 panel calibrations
+    'vendor/etc/display/qdcm_calib_data_xiaomi_k6s_38_0c_0a_fhd_dsc_video_dsi_panel.json': blob_fixup()
+        .call(blob_fixup_qdcm_calib, need_tmp_dir=False),
     (
         'vendor/lib64/libalLDC.so',
         'vendor/lib64/libalhLDC.so',

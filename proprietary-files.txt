@@ -379,6 +379,9 @@ vendor/lib64/camera/com.qti.tuned.veux_qtech_imx355.bin
 vendor/lib64/camera/com.qti.tuned.veux_sunny_ov16a1q.bin
 vendor/lib64/camera/com.qti.tuned.veux_sunny_s5khm2.bin
 
+# Display calibration
+vendor/etc/qdcm_calib_data_xiaomi_k6s_38_0c_0a_fhd_dsc_video_dsi_panel.xml:vendor/etc/display/qdcm_calib_data_xiaomi_k6s_38_0c_0a_fhd_dsc_video_dsi_panel.json
+
 # DRM
 vendor/lib64/hw/vendor.qti.hardware.qseecom@1.0-impl.so
 vendor/lib64/libminksocket.so
