@@ -33,6 +33,7 @@ PRODUCT_PACKAGES += \
 
 # Overlay
 PRODUCT_PACKAGES += \
+    ApertureOverlayVeux \
     FrameworkOverlayVeux \
     SettingsProviderOverlayVeux \
     SystemUIOverlayVeux \
