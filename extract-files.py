@@ -38,7 +38,8 @@ blob_fixups: blob_fixups_user_type = {
     ): blob_fixup()
         .fix_soname(),
     'vendor/lib64/hw/fingerprint.fpc.default.so': blob_fixup()
-        .fix_soname(),
+        .fix_soname()
+        .replace_needed('libion.so', 'libion_dmabufheap.so'),
     # Don't downmix VoIP RX to mono on a stereo PCM (pure AOSP path, stock runs vendor enhanced)
     'vendor/lib64/hw/audio.primary.holi.so': blob_fixup()
         .sig_replace('a8 b2 49 b9 f9 03 13 aa e8 e1 ff 34', 'a8b249b9f90313aa1f2003d5'),
@@ -59,6 +60,12 @@ blob_fixups: blob_fixups_user_type = {
         'vendor/etc/libnfc-nxp.conf',
     ): blob_fixup()
         .regex_replace('/dev/pn553', '/dev/nq-nci'),
+    (
+        'vendor/lib64/libacdbloader.so',
+        'vendor/lib64/libgf_ca.so',
+        'vendor/lib64/libsl_fp_impl.so',
+    ): blob_fixup()
+        .replace_needed('libion.so', 'libion_dmabufheap.so'),
 }  # fmt: skip
 
 module = ExtractUtilsModule(
