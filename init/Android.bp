@@ -9,3 +9,10 @@ prebuilt_etc {
     sub_dir: "init",
     soc_specific: true,
 }
+
+cc_library_static {
+    name: "init_xiaomi_veux",
+    srcs: ["init_xiaomi_veux.cpp"],
+    whole_static_libs: ["//device/xiaomi/sm6375-common:libinit_xiaomi_sm6375"],
+    recovery_available: true,
+}

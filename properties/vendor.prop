@@ -26,7 +26,6 @@ ro.vendor.audio.soundtrigger.xatx.vop.level=0
 ro.vendor.audio.soundtrigger.xiaomievent=1
 
 # Bluetooth
-bluetooth.device.default_name=Redmi Note 11 Pro 5G
 bluetooth.profile.asha.central.enabled=false
 
 # Camera

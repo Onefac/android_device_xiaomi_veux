@@ -43,6 +43,8 @@ $(call soong_config_set,lineage_health,charging_control_charging_disabled,0)
 PRODUCT_PACKAGES += \
     init.veux.rc
 
+$(call soong_config_set,libinit,vendor_init_lib,//$(LOCAL_PATH):init_xiaomi_veux)
+
 # NFC
 PRODUCT_PACKAGES += \
     android.hardware.nfc-service.nxp
