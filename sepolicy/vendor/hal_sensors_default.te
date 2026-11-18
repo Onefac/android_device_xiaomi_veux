@@ -1,0 +1,3 @@
+# Elliptic ultrasound proximity
+allow hal_sensors_default sensors_device:chr_file rw_file_perms;
+hal_client_domain(hal_sensors_default, hal_audio)
