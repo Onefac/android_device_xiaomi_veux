@@ -144,3 +144,7 @@ bq25890_charger.ko
 bq27xxx_battery.ko
 bq27xxx_battery_i2c.ko
 tcpci_rt1711h.ko
+sc8551_charger.ko
+ln8000_charger.ko
+ln8000_charger_2.ko
+pd_policy_manager.ko
